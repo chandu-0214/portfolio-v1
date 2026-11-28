@@ -403,12 +403,19 @@ export const EducationData = [
 
 export const WorkExperienceData = [
   {
-    title: "Associate Consultant(B1)",
-    subTitle: "Capgemini - (Dec 2024 - Present)",
+    title: "Software Engineer",
+    subTitle: "Comcast | Capgemini - (Dec 2024 - Present)",
     result: "Bengaluru",
-    modalttile: "Senior Frontend Developer",
-    modalDes: ["working for Comcast.........."],
-    des: `I recently received an offer letter from Capgemini, and I couldn't be more grateful for the support throughout the entire process. The team was incredibly responsive and always ready to assist with any queries I had. From the initial steps to the final offer, the communication was seamless, and I felt genuinely supported at every stage. Their professionalism and dedication made the experience smooth and reassuring. I highly recommend their services to anyone looking to join a fantastic company like Capgemini!`,
+    modalttile: "Full Stack Software Engineer",
+    modalDes: [
+      "Contributing to Comcast's CLEAR (Channel Lineup Entitlement & Reporting), an enterprise audit and analytics platform supporting reconciliation and reporting across 18M+ records for video operations teams across four divisions.",
+      "Developed and enhanced 75+ backend API endpoints and frontend workflows using Node.js, Koa.js, Vue.js, and Oracle/MySQL, supporting subscription reporting, entitlement management, and billing reconciliation.",
+      "Led frontend modernization by migrating the application from Vue 2 to Vue 3.5 across 60+ components, upgrading state management, routing, and UI architecture.",
+      "Built 20+ interactive dashboards and data visualizations with drill-down capabilities and historical trend analysis to help operations teams investigate subscription discrepancies.",
+      "Contributed to ETL-integrated data workflows using CloverDX, Oracle Database, and AWS S3, enabling processed data consumption, operational reporting, and report downloads.",
+      "Implemented OAuth2-based authentication, JWT verification, Redis-backed session management, and role-based access controls. Supported production deployments on AWS ECS Fargate using Docker and Concourse CI/CD.",
+    ],
+    des: `Currently working as a Software Engineer at Capgemini, contributing to Comcast's CLEAR (Channel Lineup Entitlement & Reporting) platform. Working across frontend and backend engineering using Vue.js, Node.js, and Koa.js, with integrations involving Oracle, MySQL, Redis, CloverDX, and AWS services. Focused on building scalable enterprise workflows, modernizing frontend architecture, developing REST APIs, and delivering data-driven dashboards for billing reconciliation, subscription management, and operational reporting.`,
   },
   {
     title: "Software Engineer(R&D)",
